@@ -8,6 +8,11 @@ Empresa: DMG Serviços Empresariais Ltda, CNPJ 35.416.764/0001-47, Nova Friburgo
 - [RYVEM para clínicas](https://ryvem.com.br/): agente de IA no WhatsApp, CRM, agenda conectada, retomada de conversas, alertas para a equipe, relatórios e origem dos pacientes por anúncio. Funciona no número de WhatsApp que a clínica já usa.
 - [Raio-X do WhatsApp](https://ryvem.com.br/raio-x): análise gratuita das conversas que a clínica já tem, mostrando pacientes que pediram orçamento, quiseram marcar ou sumiram sem agendar.
 
+## Por tipo de clínica
+- [IA no WhatsApp para clínica odontológica](https://ryvem.com.br/ia-whatsapp-clinica-odontologica): triagem por tratamento, agenda do consultório, retomada de orçamento, confirmação e retorno.
+- [CRM com IA no WhatsApp para clínica de estética e harmonização facial](https://ryvem.com.br/crm-clinica-estetica-harmonizacao): lead de anúncio respondido na hora, funil de pacientes, origem por anúncio, lembrete de retoque e manutenção.
+- [IA no WhatsApp para clínica médica e multidisciplinar](https://ryvem.com.br/ia-whatsapp-clinica-medica): triagem por especialidade, agenda de vários profissionais, convênio, confirmação e casos que pedem pessoa.
+
 ## Empresa
 - [Institucional](https://ryvem.com.br/institucional)
 - [Conformidade com a LGPD](https://ryvem.com.br/conformidade-lgpd)
