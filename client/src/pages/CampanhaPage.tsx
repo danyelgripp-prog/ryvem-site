@@ -195,6 +195,7 @@ export default function CampanhaPage() {
               <div className="relative w-full max-w-lg overflow-hidden max-h-[500px]">
                 <img
                   src={KANBAN_IMG}
+                onError={(e) => { e.currentTarget.style.display = "none"; }}
                   alt="Kanban de atendimentos RYVEM VET em tempo real"
                   className="w-full h-full object-cover object-top rounded-2xl shadow-2xl"
                   style={{ border: "1px solid rgba(255,255,255,0.1)", maxHeight: 480 }}
