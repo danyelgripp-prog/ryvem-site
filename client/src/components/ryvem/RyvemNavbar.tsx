@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'wouter';
 
 // Logo principal RYVEM — fundo escuro nativo, perfeita para navbar escura
-const LOGO_PRINCIPAL = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663061774247/VACwyab7ptYEtM7zHnvqz6/ryvem_logo_principal_dec02b57.png';
+const LOGO_PRINCIPAL = '/saude/assets/logo-ryvem-saude.png';
 
 const navLinks = [
   { label: 'Como trabalhamos', href: '#processo', isAnchor: true },
