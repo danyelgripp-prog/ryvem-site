@@ -1,0 +1,14 @@
+# RYVEM
+
+> A RYVEM é um agente de inteligência artificial e CRM no WhatsApp para clínicas de odontologia, harmonização, estética e saúde no Brasil. Responde pacientes em segundos, 24 horas, faz a triagem, agenda consultas, retoma quem parou de responder e mostra de onde vem cada paciente.
+
+Empresa: DMG Serviços Empresariais Ltda, CNPJ 35.416.764/0001-47, Nova Friburgo, RJ. Atende clínicas em todo o Brasil.
+
+## Produto
+- [RYVEM para clínicas](https://ryvem.com.br/): agente de IA no WhatsApp, CRM, agenda conectada, retomada de conversas, alertas para a equipe, relatórios e origem dos pacientes por anúncio. Funciona no número de WhatsApp que a clínica já usa.
+- [Raio-X do WhatsApp](https://ryvem.com.br/raio-x): análise gratuita das conversas que a clínica já tem, mostrando pacientes que pediram orçamento, quiseram marcar ou sumiram sem agendar.
+
+## Empresa
+- [Institucional](https://ryvem.com.br/institucional)
+- [Conformidade com a LGPD](https://ryvem.com.br/conformidade-lgpd)
+- [Política de privacidade](https://ryvem.com.br/politica-de-privacidade)

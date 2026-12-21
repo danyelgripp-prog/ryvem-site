@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vet.ryvem.com.br/sitemap.xml
+Sitemap: https://ryvem.com.br/sitemap.xml
