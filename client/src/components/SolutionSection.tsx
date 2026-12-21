@@ -62,6 +62,7 @@ export default function SolutionSection() {
           <div className="relative w-full max-w-lg mx-auto">
             <img
               src="https://d2xsxph8kpxj0f.cloudfront.net/310519663061774247/VACwyab7ptYEtM7zHnvqz6/atendimento_mockup_b139fbae.jpg"
+                onError={(e) => { e.currentTarget.style.display = "none"; }}
               alt="Painel de atendimento WhatsApp em tempo real"
               className="w-full rounded-2xl shadow-2xl"
               style={{ border: "1px solid rgba(255,255,255,0.1)" }}
