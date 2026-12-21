@@ -20,6 +20,7 @@ function Router() {
   return (
     <Switch>
       <Route path={"/"} component={Home} />
+      <Route path={"/institucional"} component={Home} />
       <Route path={"/vet"} component={VetHome} />
       <Route path={"/campanha"} component={CampanhaPage} />
       <Route path={"/missao-visao-valores"} component={MissaoVisaoValores} />
